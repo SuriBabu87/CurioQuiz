@@ -54,7 +54,7 @@ The backend leverages Flask, a lightweight Python web framework, combined with N
 
 1. **Clone the repository:**
    
-   git clone https://github.com/Akshaya-somu/CurioQuiz.git
+   git clone https://github.com/SuriBabu87/CurioQuiz.git
    cd CurioQuiz
 
 2. **Set up a virtual environment:**
@@ -147,8 +147,8 @@ You are free to use, modify, and distribute it.
 
 ## 📬 Contact
 ```
-**Akshaya Somu**
-Department of Computer Science and Engineering
-Shri Vishnu Engineering College for Women, Bhimavaram
-📧 Email: [akshayasomu2005@gmail.com](mailto:akshayasomu2005@gmail.com)
+**Manikala Suri Babu**
+Department of AI and ML
+Lakireddy Bali Reddy College of Engineering,Mylavaram
+📧 Email: [suri.23761a4229@gmail.com](mailto:suri.23761a4229@gmail.com)
 ```
